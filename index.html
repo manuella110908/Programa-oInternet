@@ -1,0 +1,232 @@
+<html>
+    <head>
+        <link href="style.css" rel="stylesheet" type="text/css">
+        <title>Exerc&iacute;cios</title>
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    </head>
+
+    <body>
+        <header class="topo-site">
+                    <h1 class="logo-texto">Exerc&iacute;cios</h1>
+        </header>
+
+       
+        <main class="area-dos-cards">
+            <div class="principal">
+                
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Encontre o Tri&acirc;ngulo</h2>
+                        </summary>
+                            <div class="inputs">
+                                <label for="inputLadoX">Lado X:</label><br><br>
+                                <input id="inputLadoX" type="text" placeholder="Digite o valor de X">
+                            </div>
+                            <div class="inputs">
+                                <label for="inputLadoY">Lado Y:</label><br><br>
+                                <input id="inputLadoY" type="text" placeholder="Digite o valor de Y">
+                            </div>
+                            <div class="inputs">
+                                <label for="inputLadoZ">Lado Z:</label><br><br>
+                                <input id="inputLadoZ" type="text" placeholder="Digite o valor de Z">
+                            </div>
+
+                            <button id="btVerificarTriangulo">Verificar Tri&acirc;ngulo</button>
+
+                            <h2 id="resultadoTriangulo"></h2>
+                    </details>
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Calculadora IMC</h2>
+                        </summary>
+
+                        <div class="inputs">
+                                <label for="inputAltura">Altura (m):</label><br><br>
+                                <input id="inputAltura" type="text" placeholder="Digite a altura">
+                        </div>
+
+                        <div class="inputs">
+                                <label for="inputPeso">Peso (kg):</label><br><br>
+                                <input id="inputPeso" type="text" placeholder="Digite o peso">
+                        </div>
+
+                        <button id="btVerificarImc">Verificar IMC</button>
+
+                            <h2 id="resultadoImc"></h2>
+
+                    </details>
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Calculadora de Impostos de Carros</h2>
+                        </summary>
+
+                        <div class="inputs">
+                                <label for="inputAno">Ano de Fabrica&ccedil;&atilde;o:</label><br><br>
+                                <input id="inputAno" type="text" placeholder="Digite o ano do carro">
+                        </div>
+
+                        <div class="inputs">
+                                <label for="inputValor">Valor (R$):</label><br><br>
+                                <input id="inputValor" type="text" placeholder="Digite o valor do carro">
+                        </div>
+
+                        <button id="btCalcularImposto">Calcular Imposto</button>
+                        <h2 id="h2ResultadoImposto"></h2>
+
+                    </details>
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Calculadora de Sal&aacute;rio</h2>
+                        </summary>
+
+                        <div class="tabelas">
+                         <strong>C&oacute;digos de Cargo:</strong><br>
+                                101 - Gerente<br>
+                                102 - Engenheiro<br>
+                                103 - T&eacute;cnico
+                        </div>
+
+                        <div class="inputs">
+                                <label for="inputCodigo">C&oacute;digo de Cargo:</label><br><br>
+                                <input id="inputCodigo" type="text" placeholder="Digite o c&oacute;digo do cargo">
+                        </div>
+
+                        <div class="inputs">
+                                <label for="inputSalario">Sal&aacute;rio Atual:</label><br><br>
+                                <input id="inputSalario" type="text" placeholder="Digite o Sal&aacute;rio Atual">
+                        </div>
+
+                        <button id="botaoSalario">Calcular Sal&aacute;rio</button>
+                        <h2 id="h2ResultadoSalario"></h2>
+
+
+
+                    </details>
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Calculadora de Cr&eacute;dito Banc&aacute;rio</h2>
+                        </summary>
+
+                        <div class="inputs">
+                                <label for="inputSaldo">Saldo M&eacute;dio:</label><br><br>
+                                <input id="inputSaldo" type="text" placeholder="Digite o Saldo M&eacute;dio"> 
+                        </div>
+
+                        <button id="btSaldo">Calcular Saldo</button>
+                        <h2 id="h2SaldoFinal"></h2>
+                    </details>
+
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                            <summary>
+                                <h2>Calculadora de Lanchonete</h2>
+                            </summary>
+
+                        <div class="tabelas">
+                            <strong>Card&aacute;pio (C&oacute;digos):</strong><br>
+                            1 - Cachorro quente (R$ 11,00)<br>
+                            2 - Bauru (R$ 8,50)<br>
+                            3 - Misto Quente (R$ 8,00)<br>
+                            4 - Hamburger (R$ 9,00)<br>
+                            5 - Cheeseburger (R$ 10,00)<br>
+                            6 - Refrigerante (R$ 4,50)
+                        </div>
+
+                        <div class="inputs">
+                            <label for="inputCodigoItem">C&oacute;digo do Item:</label><br><br>
+                            <input id="inputCodigoItem" type="text" placeholder="Digite o c&oacute;digo (1 a 6)">
+                        </div>
+
+                        <div class="inputs">
+                            <label for="inputQuantidade">Quantidade:</label><br><br>
+                            <input id="inputQuantidade" type="text" placeholder="Digite a quantidade">
+                        </div>
+
+                        <button id="btCalcularLanche">Calcular Total</button>
+                        <h2 id="h2ResultadoLanche"></h2>
+                    </details>
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Sistema de Vendas</h2>
+                        </summary>
+
+                        <div class="tabelas">
+                            <strong>Condi&ccedil;&otilde;es de Pagamento:</strong><br>
+                            <strong>A</strong> - &Agrave; vista em dinheiro ou cheque (10% de desconto)<br>
+                            <strong>B</strong> - &Agrave; vista no cartão de cr&eacute;dito (15% de desconto)<br>
+                            <strong>C</strong> - Em duas vezes (Preço normal sem juros)<br>
+                            <strong>D</strong> - Em duas vezes (Preço normal + 10% de juros)
+                        </div>
+
+                        <div class="inputs">
+                            <label for="inputPrecoEtiqueta">Pre&ccedil;o (R$):</label><br><br>
+                            <input id="inputPrecoEtiqueta" type="text" placeholder="Digite o preço do produto">
+                        </div>
+
+                        <div class="inputs">
+                            <label for="inputCondicao">C&oacute;digo da Condi&ccedil;&atilde;o:</label><br><br>
+                            <input id="inputCondicao" type="text" placeholder="Digite a letra (A, B, C ou D)">
+                        </div>
+
+                        <button id="btCalcularVenda">Calcular Total</button>
+                        <h2 id="h2ResultadoVenda"></h2>
+                    </details>
+                </div>
+
+                <div class="card-exercicios">
+                    <details>
+                        <summary>
+                            <h2>Sistema de Pagamentos (Professores)</h2>
+                        </summary>
+
+                        <div class="tabelas">
+                            <strong>Valor da Hora/Aula por N&iacute;vel:</strong><br>
+                                N&iacute;vel 1 - R$ 12,00 por hora/aula<br>
+                                N&iacute;vel 2 - R$ 17,00 por hora/aula<br>
+                                N&iacute;vel 3 - R$ 25,00 por hora/aula
+                        </div>
+
+                        <div class="inputs">
+                            <label for="inputNivelProf">N&iacute;vel do Professor (1, 2 ou 3):</label><br><br>
+                            <input id="inputNivelProf" type="text" placeholder="Digite o n&iacute;vel">
+                        </div>
+
+                        <div class="inputs">
+                            <label for="inputHorasSemana">Quantidade de Horas/Aula na Semana:</label><br><br>
+                            <input id="inputHorasSemana" type="text" placeholder="Digite as horas semanais">
+                        </div>
+
+                        <button id="btCalcularSalarioProf">Calcular Sal&aacute;rio</button>
+                        <h2 id="h2ResultadoProf"></h2>
+                    </details>
+                </div>
+
+            </div>
+        </main>
+
+        <div class="rodape">
+            <p>Desenvolvido por Manuella RA: 60013108 - 2º Bimestre - ADS</p>
+        </div>
+
+    </body>
+
+    <script src="script.js"></script>
+</html>

@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    color: #333; 
+}
+
+.topo-site {
+    background-color: #5a9514 ;
+    height: 120px; 
+}
+
+.logo-texto{
+    text-align: center;
+    color: white;
+    padding-top: 25px;
+}
+
+.tabelas {
+    background: #eef7e4; 
+    padding: 15px;
+    margin-top: 15px; 
+    border-radius: 8px; 
+    font-size: 20px;
+    color: #3b660b;
+    border-left: 4px solid #5a9514;
+}
+
+.rodape {
+    background-color: #2b2d42; 
+    width: 100%;
+    padding: 25px 15px;
+    text-align: center;
+    color: #a0aec0;
+    font-size: 0.9rem;
+    height:150px;
+}
+
+.area-dos-cards {
+    background-color: #e8e7e7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 75vh;
+    justify-content: center;
+    flex: 1; 
+    padding: 0px 0px 0px 0px;
+}
+
+.principal {
+  background-color: rgb(188, 180, 180); 
+    width: 70%; 
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 30px;
+    max-width: 900px;
+    gap: 20px;
+    min-height: 100vh;
+}
+
+.card-exercicios { 
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 30px;
+    border-radius: 12px;
+    padding: 10px;
+    background-color: #d9d9d9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-exercicios:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+details summary {
+    cursor: pointer;
+    padding: 5px 0;
+    outline: none;
+}
+
+details summary h2 {
+    display: inline;
+    font-size: 1.3rem;
+    color: #2c3e50;
+}
+
+details {
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    width: 100%; 
+    padding: 14px; 
+    font-size: 1rem;   
+    font-weight: 600;
+    margin-top: 20px;  
+    margin-bottom: 10px;
+    background-color: #5a9514;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #46750f;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+.inputs {
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 10px;
+    flex-direction: row; 
+    gap: 15px;
+    vertical-align: top;
+    display: inline-block;
+    width: 30%;
+    margin-left: 2%;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+ 
+.inputs label {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #495057;
+}
+
+.inputs input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.inputs input:focus {
+    border-color: #5a9514;
+    outline: none;
+}
+    
+                  
